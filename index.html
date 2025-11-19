@@ -118,7 +118,7 @@
             <fieldset>
                 <legend>Hábitos</legend>
                 <p>Redes Sociais</p>
-                <input id="facebook" name="social" value="facebook">
+                <input id="facebook" type="checkbox" value="facebook">
                 <label for="facebook">Facebook</label>
                 <br>
                 <input id="instagram" type="checkbox" name="social" value="instagram">
@@ -133,6 +133,15 @@
                 <input id="tiktok" type="checkbox" name="social" value="tiktok">
                 <label for="tiktok">TikTok</label>
                 <br>
+                <label for="musicStyle">Estilo Musica</label>
+                <input list="stylesTypes" id="musicStyle" type="text" name="userMusicStyle">
+                <datalist id="stylesTypes">
+                    <option value="Pop">
+                    <option value="Rock">
+                    <option value="Sertanejo">
+                    <option value="Eletrônica">
+                    <option value="Punk Rock">
+
             </fieldset>
 
             <button type="submit">Enviar</button>
