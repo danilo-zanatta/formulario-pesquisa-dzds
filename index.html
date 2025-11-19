@@ -19,19 +19,19 @@
             <h1>Pesquisa de Opinião</h1>
         </header>
         <section>
-            <form action="" method="get">
+            <form action="sucesso.html" method="get">
                 <fieldset>
                     <legend>Dados Pessoais</legend>
-                    <label for="name" >Nome Completo</label>
-                    <input id= "name" type="text" name="userName" required>
+                    <label for="name" class="required">Nome Completo</label>
+                    <input id="name" type="text" name="userName" required>
                     <br>
-                    <label for="age">Idade</label>
-                    <input id= "age" type="number" name="userAge" min="12" max="100" required>
+                    <label for="age" class="required">Idade</label>
+                    <input id="age" type="number" name="userAge" min="12" max="100" required>
                     <br>
                     <label for="birthDate">Data de Nascimento</label>
                     <input id = "birthDate" type="date" name="UseBirthDate">
                     <br>
-                    <label for="email">e-Mail</label>
+                    <label for="email" class="required">e-Mail</label>
                     <input id="email" type="email" name="userEmail" required>
                     <br>
                     <label for="phoneNumber">Telefone</label>
@@ -44,8 +44,8 @@
 
                 <fieldset>
                     <legend>Perfil</legend>
-                    <p>Gênero</p>
-                    <input id="fem" type="radio" name="userGender" value="Feminino">
+                    <p class="required">Gênero</p>
+                    <input id="fem" type="radio" name="userGender" value="Feminino" required>
                     <label for="fem">Feminino</label>
 
                     <input id="masc" type="radio" name="userGender" value="Masculino">
@@ -66,8 +66,8 @@
                     </select>
                     <br>
                     <label for="state">Estado</label>
-                    <select id="state" name="userState" required>
-                        <option value="notInformed">Selecione...</option>
+                    <select id="state" name="userState">
+                        <option value="" disabled selected hidden>Selecione...</option>
                         <option value="acre">Acre</option>
                         <option value="alagoas">Alagoas</option>
                         <option value="amapá">Amapá</option>
@@ -97,7 +97,7 @@
                         <option value="tocantins">Tocantins</option>
                     </select>
                     <br>
-                    <label for="city">Cidade</label>
+                    <label for="city" class="required">Cidade</label>
                     <input id="city" type="text" name="userCity" required>
                     <br>
                     <label for="education">Nível de Escolaridade</label>
@@ -114,11 +114,11 @@
                         <option value="Doutorado">Doutorado</option>
                     </select>
                     <br>
-                    <label for="profession">Profissão</label>
+                    <label for="profession" class="required">Profissão</label>
                     <input id="profession" type="text" name="userProfession" required>
                     <br>
-                    <label for="inconme">Renda Mensal</label>
-                    <input id="inconme" name="monthlyIncome" min="0" step="0.01" required>
+                    <label for="inconme" class="required">Renda Mensal</label>
+                    <input id="inconme" type="number" name="monthlyIncome" min="0" step="0.01" required>
                     <br>
                 </fieldset>
 
@@ -129,7 +129,7 @@
                     <label for="facebook">Facebook</label>
                     <br>
                     <input id="instagram" type="checkbox" name="social" value="instagram">
-                    <label for="social">Instagram</label>
+                    <label for="instagram">Instagram</label>
                     <br>
                     <input id="x" type="checkbox" name="social" value="x">
                     <label for="x">X</label>
@@ -140,7 +140,7 @@
                     <input id="tiktok" type="checkbox" name="social" value="tiktok">
                     <label for="tiktok">TikTok</label>
                     <br>
-                    <label for="musicStyle">Estilo Musica</label>
+                    <label for="musicStyle">Estilo Musical</label>
                     <input list="stylesTypes" id="musicStyle" type="text" name="userMusicStyle">
                     <datalist id="stylesTypes">
                         <option value="Pop">
@@ -179,7 +179,7 @@
                 </fieldset>
 
                 <fieldset>
-                    <legend>Consentimento LGPD</legend>
+                    <legend class="required">Consentimento LGPD</legend>
                     <input id="consent" type="checkbox" name="userConsent" value="accept" required>
                     <label for="consent">Eu concordo com o armazenamento e uso dos meus dados conforme a LGPD.</label>
                 </fieldset>
