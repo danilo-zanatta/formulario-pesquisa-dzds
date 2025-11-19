@@ -32,6 +32,7 @@ form{
     background-color: white;
     padding: 15px;
     border-radius: 10px;
+    margin-bottom: 100px
 }
 
 fieldset{
@@ -50,6 +51,11 @@ legend{
 label{
     display: inline-block;
     margin-bottom: 5px;
+}
+
+p{
+    margin-bottom: 15px;
+    font-size: bold;
 }
 
 input, select, textarea{
@@ -75,3 +81,22 @@ input[type="color"]{
     padding: 0 5px;
 }
 
+button{
+    width: 100px;
+    height: 30px;
+    background-color: #ffffff;
+    margin-right: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover{
+    background-color: #4CAF50;
+    color: white;
+}
+
+button[type="reset"]:hover{
+    background-color: orangered;
+    color: white;
+}
